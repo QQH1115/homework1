@@ -1,0 +1,18 @@
+{
+  "name": "xiaojian-campus-parcel-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "description": "小件：能说会做的校园快递取件小助手（MCP + Node.js + SQLite）",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test --test-isolation=none tests"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  }
+}
